@@ -1,10 +1,11 @@
 import express from "express"; 
+import products from "../models/products";
 
 const router = express.Router(); 
 
 router.route("/")
-.get()
-.post(); 
+.get(productsController.getProducts)
+.post(products.); 
 
 router.route("/:id")
 .put()
